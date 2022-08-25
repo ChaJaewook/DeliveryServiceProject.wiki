@@ -15,3 +15,17 @@ Java, Spring Boot
  - serviceName : 조회할 택배사 이름
  - inVoiceNumber : 조회할 운송장 번호
 
+## 데이터 구조(Json)
+{
+ "serviceName":"택배사이름",
+ "invoiceNumber":"운송장번호"
+}
+
+## 택배사 코드
+1. rozen==> 로젠택배
+2. hanjin==> 한진택배
+3. cj==> CJ대한통운
+4. lotte==> 롯데택배
+5. postoffice==> 우체국택배
+
+
